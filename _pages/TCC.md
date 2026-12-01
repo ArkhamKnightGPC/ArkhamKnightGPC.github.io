@@ -7,7 +7,7 @@ redirect_from:
   - /TCC
 ---
 
-## Designing a Loosely-Coupled SHA-3 Coprocessor in a RISC-V SoC for the CROSS Post-Quantum Signature Scheme
+## Design of a Loosely-Coupled SHA-3 Coprocessor in a RISC-V SoC for the CROSS Post-Quantum Signature Scheme
 
 Once the access to practical quantum computers becomes available, classical asymmetric cryptographic algorithms will become vulnerable. The transition to post-quantum cryptography is a highly relevant engineering challenge with the National Institute of Standards and Technology (NIST) working towards standards for post-quantum cryptography and European Union countries planning to transition all of their security systems by 2035. In this context, offloading tasks from application code into dedicated hardware architectures is often necessary to meet real-time application requirements in resource constrained embedded systems. Due to large deployments of smart devices, hardware architectures targeting cryptographic primitives, such as the Secure Hash Algorithm-3 (SHA-3), have emerged as an effective compromise between the flexibility of software implementations and the high data throughputs of hardware implementations.
 
