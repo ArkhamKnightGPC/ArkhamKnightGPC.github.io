@@ -22,5 +22,6 @@ SHA-3 functions are an important computational bottleneck in many post-quantum c
 
 - [Project monograph](https://arkhamknightgpc.github.io/files/graduation_project_monograph.pdf)
 - [Presentation slides (in Brazilian portuguese)](https://arkhamknightgpc.github.io/files/graduation_project_slides_pt.pdf)
+- [Project video presentation (in Brazilian portuguese)](https://www.youtube.com/watch?v=oBJv7FmagV4)
 - [Github repository for the LOCO-SHA3 coprocessor](https://github.com/ArkhamKnightGPC/LOCO-SHA3)
 - [Github repository for the LOCO-SoC system](https://github.com/ArkhamKnightGPC/LOCO-SoC)
